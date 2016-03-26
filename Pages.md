@@ -1,0 +1,1 @@
+Anaglyph Lite theme doesn't have page templates. Use WordPress built-in WYSIWYG editor with additional Fruitful shortcodes to build pages and posts easily. 
