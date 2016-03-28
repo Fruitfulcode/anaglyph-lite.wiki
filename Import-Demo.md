@@ -1,4 +1,4 @@
-If you would like to get demo content pages as on the <a href="http://themes.fruitfulcode.com/anaglyph/">demo website</a>, please follow the instructions:
+If you would like to get demo content pages as on the <a href="http://themes.fruitfulcode.com/anaglyph-lite/">demo website</a>, please follow the instructions:
 
    1. Download the <a href="http://themes.fruitfulcode.com/anaglyph-lite/dummy_data.xml.zip">demo content file.</a>
    2. Navigate to **Tools > Import**.
