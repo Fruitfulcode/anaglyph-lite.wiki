@@ -6,7 +6,7 @@
 ![Reading](https://github.com/Fruitfulcode/anaglyph-lite/blob/documentation/reading.png)<br>
 
 To set up columns layout for content on the page follow this steps:
-  1. Make sure that Fruitful Shortcodes plugin activated.
+  1. Active Fruitful Shortcodes plugin.
   2. Open the page where you want to insert columns.<br>
    _note: If you only see one row of options in text editor, click Toolbar toggle at the end of the row._
   3. Click Add columns, for example Add 1/3 columns.<br>
