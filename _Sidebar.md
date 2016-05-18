@@ -1,5 +1,6 @@
 <ul>
 <li><a href="/Fruitfulcode/anaglyph-lite/wiki">Home</a></li>
+<li><a href="/Fruitfulcode/anaglyph-lite/wiki/Installing-Plugins">Installing Plugins</a></li>
 <li><a href="/Fruitfulcode/anaglyph-lite/wiki/Import-Demo">Import Demo</a></li>
 <li><a href="/Fruitfulcode/anaglyph-lite/wiki/Home-Page">Home page</a></li>
 <li><a href="/Fruitfulcode/anaglyph-lite/wiki/Pages">Pages</a></li>
