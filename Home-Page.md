@@ -11,4 +11,7 @@ To set up columns layout for content on the page follow this steps:
    _note: If you only see one row of options in text editor, click Toolbar toggle at the end of the row._
   3. Click Add columns, for example Add 1/3 columns.<br>
   Also you can extend the columns by adding icons and specifying font-size, like this:<br>
-![Columns layout](https://github.com/Fruitfulcode/anaglyph-lite/blob/documentation/columns-layout.png)
+![Columns layout](https://github.com/Fruitfulcode/anaglyph-lite/blob/documentation/columns-layout.png)<br>
+
+Result:<br>
+![Columns layout](https://github.com/Fruitfulcode/anaglyph-lite/blob/documentation/anaglyph-columns.png)
