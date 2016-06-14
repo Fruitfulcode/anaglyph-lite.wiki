@@ -9,7 +9,7 @@
 Thank you for using Anaglyph Lite theme. If you have any questions that are beyond the scope of this help file, please feel free to email us. Thanks!
 
 #### Check out our tutorial on how to set up Anaglyph Lite theme:<br>
-<a href="https://www.youtube.com/watch?v=DgZfumn2BwU" target="_blank"><img width="100%" src="https://github.com/Fruitfulcode/anaglyph-lite/raw/documentation/setting-up-theme.png"></a>
+<a href="https://www.youtube.com/watch?v=DgZfumn2BwU" target="_blank"><img width="100%" src="https://github.com/Fruitfulcode/anaglyph-lite/raw/documentation/setting-up-theme.jpg"></a>
 
 ###Installing Theme###
 
